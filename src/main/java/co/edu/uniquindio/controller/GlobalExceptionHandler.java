@@ -18,5 +18,6 @@ public class GlobalExceptionHandler {
         body.put("error", "BAD_REQUEST");
         body.put("message", e.getMessage());
         return body;
+
     }
 }
